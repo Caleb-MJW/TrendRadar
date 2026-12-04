@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T09:23:25.821894+08:00",
+  "generated_at": "2026-12-04T21:56:18.031197+08:00",
   "mode": "real",
   "warnings": [],
   "clusters": [
@@ -18,11 +18,11 @@
         "B站热门"
       ],
       "first_seen": "2026-12-04T00:08:53.973990+08:00",
-      "last_seen": "2026-12-04T00:08:53.973990+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
       "highest_rank": 1,
-      "appear_count": 1,
+      "appear_count": 2,
       "is_multi_platform": false,
-      "heat_trend": "new",
+      "heat_trend": "steady",
       "primary_source_url": "https://www.bilibili.com/video/BV1Mr1ezGEva",
       "primary_board_item_url": "https://www.bilibili.com/video/BV1Mr1ezGEva",
       "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
@@ -53,6 +53,23 @@
           "source_rank": 1,
           "hot_score": 2078084,
           "crawl_time": "2026-12-04T00:08:53.973990+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1Mr1ezGEva",
+          "board_item_url": "https://www.bilibili.com/video/BV1Mr1ezGEva",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        },
+        {
+          "id": "real-B站热门-1-de59ed2fb08d",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "《我乘着风飞过来》素不相识的网友一人一句",
+          "source_rank": 1,
+          "hot_score": 2479089,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
           "source_url": "https://www.bilibili.com/video/BV1Mr1ezGEva",
           "board_item_url": "https://www.bilibili.com/video/BV1Mr1ezGEva",
           "board_url": "https://www.bilibili.com/v/popular/rank/all",
@@ -114,6 +131,131 @@
       ]
     },
     {
+      "cluster_id": "cluster-2026-12-04-041",
+      "main_title": "誓言铮铮 重温这神圣一刻",
+      "original_titles": [
+        "誓言铮铮 重温这神圣一刻"
+      ],
+      "source_platforms": [
+        "百度热搜"
+      ],
+      "board_names": [
+        "百度热搜榜"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 1,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
+      "primary_search_url": "",
+      "source_level": "board_page",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [],
+      "board_item_urls": [],
+      "board_urls": [
+        "https://top.baidu.com/board?tab=realtime"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-百度热搜-1-a2ae7e591aa0",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "誓言铮铮 重温这神圣一刻",
+          "source_rank": 1,
+          "hot_score": 7808621,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-022",
+      "main_title": "《不完全燃烧》首曝PV | 原爆点",
+      "original_titles": [
+        "《不完全燃烧》首曝PV | 原爆点"
+      ],
+      "source_platforms": [
+        "B站热门"
+      ],
+      "board_names": [
+        "B站热门"
+      ],
+      "first_seen": "2026-12-04T00:08:53.973990+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 2,
+      "appear_count": 2,
+      "is_multi_platform": false,
+      "heat_trend": "steady",
+      "primary_source_url": "https://www.bilibili.com/video/BV1Y11kzrEMd",
+      "primary_board_item_url": "https://www.bilibili.com/video/BV1Y11kzrEMd",
+      "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
+      "primary_search_url": "",
+      "source_level": "original",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1Y11kzrEMd"
+      ],
+      "board_item_urls": [
+        "https://www.bilibili.com/video/BV1Y11kzrEMd"
+      ],
+      "board_urls": [
+        "https://www.bilibili.com/v/popular/rank/all"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-B站热门-2-75618df93614",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "《不完全燃烧》首曝PV | 原爆点",
+          "source_rank": 2,
+          "hot_score": 4269756,
+          "crawl_time": "2026-12-04T00:08:53.973990+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1Y11kzrEMd",
+          "board_item_url": "https://www.bilibili.com/video/BV1Y11kzrEMd",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        },
+        {
+          "id": "real-B站热门-2-75618df93614",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "《不完全燃烧》首曝PV | 原爆点",
+          "source_rank": 2,
+          "hot_score": 5543788,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1Y11kzrEMd",
+          "board_item_url": "https://www.bilibili.com/video/BV1Y11kzrEMd",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
       "cluster_id": "cluster-2026-12-04-002",
       "main_title": "“五险一金”升级为“六险一金”",
       "original_titles": [
@@ -166,10 +308,62 @@
       ]
     },
     {
-      "cluster_id": "cluster-2026-12-04-022",
-      "main_title": "《不完全燃烧》首曝PV | 原爆点",
+      "cluster_id": "cluster-2026-12-04-042",
+      "main_title": "未来10年 孩子要往这些方向培养",
       "original_titles": [
-        "《不完全燃烧》首曝PV | 原爆点"
+        "未来10年 孩子要往这些方向培养"
+      ],
+      "source_platforms": [
+        "百度热搜"
+      ],
+      "board_names": [
+        "百度热搜榜"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 2,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
+      "primary_search_url": "",
+      "source_level": "board_page",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [],
+      "board_item_urls": [],
+      "board_urls": [
+        "https://top.baidu.com/board?tab=realtime"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-百度热搜-2-59068725b522",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "未来10年 孩子要往这些方向培养",
+          "source_rank": 2,
+          "hot_score": 7713985,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-023",
+      "main_title": "摆摊卖烤冷面教程，演示一下我是怎么做的。",
+      "original_titles": [
+        "摆摊卖烤冷面教程，演示一下我是怎么做的。"
       ],
       "source_platforms": [
         "B站热门"
@@ -178,13 +372,13 @@
         "B站热门"
       ],
       "first_seen": "2026-12-04T00:08:53.973990+08:00",
-      "last_seen": "2026-12-04T00:08:53.973990+08:00",
-      "highest_rank": 2,
-      "appear_count": 1,
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 3,
+      "appear_count": 2,
       "is_multi_platform": false,
-      "heat_trend": "new",
-      "primary_source_url": "https://www.bilibili.com/video/BV1Y11kzrEMd",
-      "primary_board_item_url": "https://www.bilibili.com/video/BV1Y11kzrEMd",
+      "heat_trend": "steady",
+      "primary_source_url": "https://www.bilibili.com/video/BV1FR1azREJk",
+      "primary_board_item_url": "https://www.bilibili.com/video/BV1FR1azREJk",
       "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
       "primary_search_url": "",
       "source_level": "original",
@@ -192,10 +386,10 @@
       "source_origin_type": "hotlist",
       "is_reference_valid": true,
       "source_urls": [
-        "https://www.bilibili.com/video/BV1Y11kzrEMd"
+        "https://www.bilibili.com/video/BV1FR1azREJk"
       ],
       "board_item_urls": [
-        "https://www.bilibili.com/video/BV1Y11kzrEMd"
+        "https://www.bilibili.com/video/BV1FR1azREJk"
       ],
       "board_urls": [
         "https://www.bilibili.com/v/popular/rank/all"
@@ -203,18 +397,35 @@
       "search_urls": [],
       "items": [
         {
-          "id": "real-B站热门-2-75618df93614",
+          "id": "real-B站热门-3-dc610a72861c",
           "mode": "real",
           "source_origin_type": "hotlist",
           "is_reference_valid": true,
           "source_platform": "B站热门",
           "board_name": "B站热门",
-          "original_title": "《不完全燃烧》首曝PV | 原爆点",
-          "source_rank": 2,
-          "hot_score": 4269756,
+          "original_title": "摆摊卖烤冷面教程，演示一下我是怎么做的。",
+          "source_rank": 3,
+          "hot_score": 2785550,
           "crawl_time": "2026-12-04T00:08:53.973990+08:00",
-          "source_url": "https://www.bilibili.com/video/BV1Y11kzrEMd",
-          "board_item_url": "https://www.bilibili.com/video/BV1Y11kzrEMd",
+          "source_url": "https://www.bilibili.com/video/BV1FR1azREJk",
+          "board_item_url": "https://www.bilibili.com/video/BV1FR1azREJk",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        },
+        {
+          "id": "real-B站热门-3-dc610a72861c",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "摆摊卖烤冷面教程，演示一下我是怎么做的。",
+          "source_rank": 3,
+          "hot_score": 3117823,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1FR1azREJk",
+          "board_item_url": "https://www.bilibili.com/video/BV1FR1azREJk",
           "board_url": "https://www.bilibili.com/v/popular/rank/all",
           "source_level": "original",
           "tags_raw": []
@@ -274,10 +485,62 @@
       ]
     },
     {
-      "cluster_id": "cluster-2026-12-04-023",
-      "main_title": "摆摊卖烤冷面教程，演示一下我是怎么做的。",
+      "cluster_id": "cluster-2026-12-04-043",
+      "main_title": "降温可超20℃！多地气温大跳水",
       "original_titles": [
-        "摆摊卖烤冷面教程，演示一下我是怎么做的。"
+        "降温可超20℃！多地气温大跳水"
+      ],
+      "source_platforms": [
+        "百度热搜"
+      ],
+      "board_names": [
+        "百度热搜榜"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 3,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
+      "primary_search_url": "",
+      "source_level": "board_page",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [],
+      "board_item_urls": [],
+      "board_urls": [
+        "https://top.baidu.com/board?tab=realtime"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-百度热搜-3-7af1aa518833",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "降温可超20℃！多地气温大跳水",
+          "source_rank": 3,
+          "hot_score": 7618919,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-024",
+      "main_title": "此心已尽，此路无悔，此局皆好！",
+      "original_titles": [
+        "此心已尽，此路无悔，此局皆好！"
       ],
       "source_platforms": [
         "B站热门"
@@ -286,13 +549,13 @@
         "B站热门"
       ],
       "first_seen": "2026-12-04T00:08:53.973990+08:00",
-      "last_seen": "2026-12-04T00:08:53.973990+08:00",
-      "highest_rank": 3,
-      "appear_count": 1,
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 4,
+      "appear_count": 2,
       "is_multi_platform": false,
-      "heat_trend": "new",
-      "primary_source_url": "https://www.bilibili.com/video/BV1FR1azREJk",
-      "primary_board_item_url": "https://www.bilibili.com/video/BV1FR1azREJk",
+      "heat_trend": "steady",
+      "primary_source_url": "https://www.bilibili.com/video/BV1uT1QzbEmM",
+      "primary_board_item_url": "https://www.bilibili.com/video/BV1uT1QzbEmM",
       "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
       "primary_search_url": "",
       "source_level": "original",
@@ -300,10 +563,10 @@
       "source_origin_type": "hotlist",
       "is_reference_valid": true,
       "source_urls": [
-        "https://www.bilibili.com/video/BV1FR1azREJk"
+        "https://www.bilibili.com/video/BV1uT1QzbEmM"
       ],
       "board_item_urls": [
-        "https://www.bilibili.com/video/BV1FR1azREJk"
+        "https://www.bilibili.com/video/BV1uT1QzbEmM"
       ],
       "board_urls": [
         "https://www.bilibili.com/v/popular/rank/all"
@@ -311,18 +574,35 @@
       "search_urls": [],
       "items": [
         {
-          "id": "real-B站热门-3-dc610a72861c",
+          "id": "real-B站热门-4-b1b1feaff900",
           "mode": "real",
           "source_origin_type": "hotlist",
           "is_reference_valid": true,
           "source_platform": "B站热门",
           "board_name": "B站热门",
-          "original_title": "摆摊卖烤冷面教程，演示一下我是怎么做的。",
-          "source_rank": 3,
-          "hot_score": 2785550,
+          "original_title": "此心已尽，此路无悔，此局皆好！",
+          "source_rank": 4,
+          "hot_score": 1180171,
           "crawl_time": "2026-12-04T00:08:53.973990+08:00",
-          "source_url": "https://www.bilibili.com/video/BV1FR1azREJk",
-          "board_item_url": "https://www.bilibili.com/video/BV1FR1azREJk",
+          "source_url": "https://www.bilibili.com/video/BV1uT1QzbEmM",
+          "board_item_url": "https://www.bilibili.com/video/BV1uT1QzbEmM",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        },
+        {
+          "id": "real-B站热门-6-bc2c719e1060",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "此心已尽，此路无悔，此局皆好！",
+          "source_rank": 6,
+          "hot_score": 1379456,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1uT1QzbEmM",
+          "board_item_url": "https://www.bilibili.com/video/BV1uT1QzbEmM",
           "board_url": "https://www.bilibili.com/v/popular/rank/all",
           "source_level": "original",
           "tags_raw": []
@@ -382,10 +662,118 @@
       ]
     },
     {
-      "cluster_id": "cluster-2026-12-04-024",
-      "main_title": "此心已尽，此路无悔，此局皆好！",
+      "cluster_id": "cluster-2026-12-04-044",
+      "main_title": "中国的三张“身份牌”亮了",
       "original_titles": [
-        "此心已尽，此路无悔，此局皆好！"
+        "中国的三张“身份牌”亮了"
+      ],
+      "source_platforms": [
+        "百度热搜"
+      ],
+      "board_names": [
+        "百度热搜榜"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 4,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
+      "primary_search_url": "",
+      "source_level": "board_page",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [],
+      "board_item_urls": [],
+      "board_urls": [
+        "https://top.baidu.com/board?tab=realtime"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-百度热搜-4-234260e5c25d",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "中国的三张“身份牌”亮了",
+          "source_rank": 4,
+          "hot_score": 7523059,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-061",
+      "main_title": "买瓜剧组的日常",
+      "original_titles": [
+        "买瓜剧组的日常"
+      ],
+      "source_platforms": [
+        "B站热门"
+      ],
+      "board_names": [
+        "B站热门"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 4,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "https://www.bilibili.com/video/BV1czkzzMEip",
+      "primary_board_item_url": "https://www.bilibili.com/video/BV1czkzzMEip",
+      "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
+      "primary_search_url": "",
+      "source_level": "original",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1czkzzMEip"
+      ],
+      "board_item_urls": [
+        "https://www.bilibili.com/video/BV1czkzzMEip"
+      ],
+      "board_urls": [
+        "https://www.bilibili.com/v/popular/rank/all"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-B站热门-4-aae5de926aa5",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "买瓜剧组的日常",
+          "source_rank": 4,
+          "hot_score": 1403393,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1czkzzMEip",
+          "board_item_url": "https://www.bilibili.com/video/BV1czkzzMEip",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-035",
+      "main_title": "《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！",
+      "original_titles": [
+        "《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！"
       ],
       "source_platforms": [
         "B站热门"
@@ -394,13 +782,13 @@
         "B站热门"
       ],
       "first_seen": "2026-12-04T00:08:53.973990+08:00",
-      "last_seen": "2026-12-04T00:08:53.973990+08:00",
-      "highest_rank": 4,
-      "appear_count": 1,
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 5,
+      "appear_count": 2,
       "is_multi_platform": false,
-      "heat_trend": "new",
-      "primary_source_url": "https://www.bilibili.com/video/BV1uT1QzbEmM",
-      "primary_board_item_url": "https://www.bilibili.com/video/BV1uT1QzbEmM",
+      "heat_trend": "steady",
+      "primary_source_url": "https://www.bilibili.com/video/BV1FR1azREux",
+      "primary_board_item_url": "https://www.bilibili.com/video/BV1FR1azREux",
       "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
       "primary_search_url": "",
       "source_level": "original",
@@ -408,10 +796,10 @@
       "source_origin_type": "hotlist",
       "is_reference_valid": true,
       "source_urls": [
-        "https://www.bilibili.com/video/BV1uT1QzbEmM"
+        "https://www.bilibili.com/video/BV1FR1azREux"
       ],
       "board_item_urls": [
-        "https://www.bilibili.com/video/BV1uT1QzbEmM"
+        "https://www.bilibili.com/video/BV1FR1azREux"
       ],
       "board_urls": [
         "https://www.bilibili.com/v/popular/rank/all"
@@ -419,20 +807,162 @@
       "search_urls": [],
       "items": [
         {
-          "id": "real-B站热门-4-b1b1feaff900",
+          "id": "real-B站热门-15-f3355998267d",
           "mode": "real",
           "source_origin_type": "hotlist",
           "is_reference_valid": true,
           "source_platform": "B站热门",
           "board_name": "B站热门",
-          "original_title": "此心已尽，此路无悔，此局皆好！",
-          "source_rank": 4,
-          "hot_score": 1180171,
+          "original_title": "《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！",
+          "source_rank": 15,
+          "hot_score": 2399526,
           "crawl_time": "2026-12-04T00:08:53.973990+08:00",
-          "source_url": "https://www.bilibili.com/video/BV1uT1QzbEmM",
-          "board_item_url": "https://www.bilibili.com/video/BV1uT1QzbEmM",
+          "source_url": "https://www.bilibili.com/video/BV1FR1azREux",
+          "board_item_url": "https://www.bilibili.com/video/BV1FR1azREux",
           "board_url": "https://www.bilibili.com/v/popular/rank/all",
           "source_level": "original",
+          "tags_raw": []
+        },
+        {
+          "id": "real-B站热门-5-151830003bd5",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！",
+          "source_rank": 5,
+          "hot_score": 4602216,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1FR1azREux",
+          "board_item_url": "https://www.bilibili.com/video/BV1FR1azREux",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-025",
+      "main_title": "多 动 症 4.0（宋老虎番外篇）",
+      "original_titles": [
+        "多 动 症 4.0（宋老虎番外篇）"
+      ],
+      "source_platforms": [
+        "B站热门"
+      ],
+      "board_names": [
+        "B站热门"
+      ],
+      "first_seen": "2026-12-04T00:08:53.973990+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 5,
+      "appear_count": 2,
+      "is_multi_platform": false,
+      "heat_trend": "steady",
+      "primary_source_url": "https://www.bilibili.com/video/BV1dhyrzME9J",
+      "primary_board_item_url": "https://www.bilibili.com/video/BV1dhyrzME9J",
+      "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
+      "primary_search_url": "",
+      "source_level": "original",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1dhyrzME9J"
+      ],
+      "board_item_urls": [
+        "https://www.bilibili.com/video/BV1dhyrzME9J"
+      ],
+      "board_urls": [
+        "https://www.bilibili.com/v/popular/rank/all"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-B站热门-5-de5d7608d054",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "多 动 症 4.0（宋老虎番外篇）",
+          "source_rank": 5,
+          "hot_score": 3283037,
+          "crawl_time": "2026-12-04T00:08:53.973990+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1dhyrzME9J",
+          "board_item_url": "https://www.bilibili.com/video/BV1dhyrzME9J",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        },
+        {
+          "id": "real-B站热门-7-58b3b556f11c",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "多 动 症 4.0（宋老虎番外篇）",
+          "source_rank": 7,
+          "hot_score": 3662911,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1dhyrzME9J",
+          "board_item_url": "https://www.bilibili.com/video/BV1dhyrzME9J",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-045",
+      "main_title": "九阳股份否认收购腾讯阿里",
+      "original_titles": [
+        "九阳股份否认收购腾讯阿里"
+      ],
+      "source_platforms": [
+        "百度热搜"
+      ],
+      "board_names": [
+        "百度热搜榜"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 5,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
+      "primary_search_url": "",
+      "source_level": "board_page",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [],
+      "board_item_urls": [],
+      "board_urls": [
+        "https://top.baidu.com/board?tab=realtime"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-百度热搜-5-370e025e546f",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "九阳股份否认收购腾讯阿里",
+          "source_rank": 5,
+          "hot_score": 7427322,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
           "tags_raw": []
         }
       ]
@@ -485,62 +1015,6 @@
           "board_item_url": "",
           "board_url": "https://top.baidu.com/board?tab=realtime",
           "source_level": "board_page",
-          "tags_raw": []
-        }
-      ]
-    },
-    {
-      "cluster_id": "cluster-2026-12-04-025",
-      "main_title": "多 动 症 4.0（宋老虎番外篇）",
-      "original_titles": [
-        "多 动 症 4.0（宋老虎番外篇）"
-      ],
-      "source_platforms": [
-        "B站热门"
-      ],
-      "board_names": [
-        "B站热门"
-      ],
-      "first_seen": "2026-12-04T00:08:53.973990+08:00",
-      "last_seen": "2026-12-04T00:08:53.973990+08:00",
-      "highest_rank": 5,
-      "appear_count": 1,
-      "is_multi_platform": false,
-      "heat_trend": "new",
-      "primary_source_url": "https://www.bilibili.com/video/BV1dhyrzME9J",
-      "primary_board_item_url": "https://www.bilibili.com/video/BV1dhyrzME9J",
-      "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
-      "primary_search_url": "",
-      "source_level": "original",
-      "mode": "real",
-      "source_origin_type": "hotlist",
-      "is_reference_valid": true,
-      "source_urls": [
-        "https://www.bilibili.com/video/BV1dhyrzME9J"
-      ],
-      "board_item_urls": [
-        "https://www.bilibili.com/video/BV1dhyrzME9J"
-      ],
-      "board_urls": [
-        "https://www.bilibili.com/v/popular/rank/all"
-      ],
-      "search_urls": [],
-      "items": [
-        {
-          "id": "real-B站热门-5-de5d7608d054",
-          "mode": "real",
-          "source_origin_type": "hotlist",
-          "is_reference_valid": true,
-          "source_platform": "B站热门",
-          "board_name": "B站热门",
-          "original_title": "多 动 症 4.0（宋老虎番外篇）",
-          "source_rank": 5,
-          "hot_score": 3283037,
-          "crawl_time": "2026-12-04T00:08:53.973990+08:00",
-          "source_url": "https://www.bilibili.com/video/BV1dhyrzME9J",
-          "board_item_url": "https://www.bilibili.com/video/BV1dhyrzME9J",
-          "board_url": "https://www.bilibili.com/v/popular/rank/all",
-          "source_level": "original",
           "tags_raw": []
         }
       ]
@@ -654,6 +1128,58 @@
       ]
     },
     {
+      "cluster_id": "cluster-2026-12-04-046",
+      "main_title": "黄仁勋听证会频现“无语”表情包",
+      "original_titles": [
+        "黄仁勋听证会频现“无语”表情包"
+      ],
+      "source_platforms": [
+        "百度热搜"
+      ],
+      "board_names": [
+        "百度热搜榜"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 6,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
+      "primary_search_url": "",
+      "source_level": "board_page",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [],
+      "board_item_urls": [],
+      "board_urls": [
+        "https://top.baidu.com/board?tab=realtime"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-百度热搜-6-6da8d2d653d6",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "黄仁勋听证会频现“无语”表情包",
+          "source_rank": 6,
+          "hot_score": 7328610,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
       "cluster_id": "cluster-2026-12-04-007",
       "main_title": "“最美大众”正式停产",
       "original_titles": [
@@ -697,6 +1223,58 @@
           "source_rank": 7,
           "hot_score": 7235420,
           "crawl_time": "2026-12-04T00:08:53.973990+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-047",
+      "main_title": "咱家飞机太帅了",
+      "original_titles": [
+        "咱家飞机太帅了"
+      ],
+      "source_platforms": [
+        "百度热搜"
+      ],
+      "board_names": [
+        "百度热搜榜"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 7,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
+      "primary_search_url": "",
+      "source_level": "board_page",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [],
+      "board_item_urls": [],
+      "board_urls": [
+        "https://top.baidu.com/board?tab=realtime"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-百度热搜-7-964c8e3bd9e1",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "咱家飞机太帅了",
+          "source_rank": 7,
+          "hot_score": 7233813,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
           "source_url": "",
           "board_item_url": "",
           "board_url": "https://top.baidu.com/board?tab=realtime",
@@ -818,6 +1396,62 @@
       ]
     },
     {
+      "cluster_id": "cluster-2026-12-04-062",
+      "main_title": "多 动 症 王 子",
+      "original_titles": [
+        "多 动 症 王 子"
+      ],
+      "source_platforms": [
+        "B站热门"
+      ],
+      "board_names": [
+        "B站热门"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 8,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "https://www.bilibili.com/video/BV1uQ1kzqESx",
+      "primary_board_item_url": "https://www.bilibili.com/video/BV1uQ1kzqESx",
+      "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
+      "primary_search_url": "",
+      "source_level": "original",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1uQ1kzqESx"
+      ],
+      "board_item_urls": [
+        "https://www.bilibili.com/video/BV1uQ1kzqESx"
+      ],
+      "board_urls": [
+        "https://www.bilibili.com/v/popular/rank/all"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-B站热门-8-95758b914eba",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "多 动 症 王 子",
+          "source_rank": 8,
+          "hot_score": 3046936,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1uQ1kzqESx",
+          "board_item_url": "https://www.bilibili.com/video/BV1uQ1kzqESx",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
       "cluster_id": "cluster-2026-12-04-008",
       "main_title": "李一桐塑料袋飞天舞惊艳全场",
       "original_titles": [
@@ -865,6 +1499,131 @@
           "board_item_url": "",
           "board_url": "https://top.baidu.com/board?tab=realtime",
           "source_level": "board_page",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-048",
+      "main_title": "黄仁勋听证会遭炮轰 特朗普声援",
+      "original_titles": [
+        "黄仁勋听证会遭炮轰 特朗普声援"
+      ],
+      "source_platforms": [
+        "百度热搜"
+      ],
+      "board_names": [
+        "百度热搜榜"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 8,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
+      "primary_search_url": "",
+      "source_level": "board_page",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [],
+      "board_item_urls": [],
+      "board_urls": [
+        "https://top.baidu.com/board?tab=realtime"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-百度热搜-8-ebc90842d50a",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "黄仁勋听证会遭炮轰 特朗普声援",
+          "source_rank": 8,
+          "hot_score": 7136045,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-034",
+      "main_title": "KDA女团❌凑企鹅女团✅",
+      "original_titles": [
+        "KDA女团❌凑企鹅女团✅"
+      ],
+      "source_platforms": [
+        "B站热门"
+      ],
+      "board_names": [
+        "B站热门"
+      ],
+      "first_seen": "2026-12-04T00:08:53.973990+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 9,
+      "appear_count": 2,
+      "is_multi_platform": false,
+      "heat_trend": "steady",
+      "primary_source_url": "https://www.bilibili.com/video/BV1MZkvzzESB",
+      "primary_board_item_url": "https://www.bilibili.com/video/BV1MZkvzzESB",
+      "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
+      "primary_search_url": "",
+      "source_level": "original",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1MZkvzzESB"
+      ],
+      "board_item_urls": [
+        "https://www.bilibili.com/video/BV1MZkvzzESB"
+      ],
+      "board_urls": [
+        "https://www.bilibili.com/v/popular/rank/all"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-B站热门-14-eb77acdab7f4",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "KDA女团❌凑企鹅女团✅",
+          "source_rank": 14,
+          "hot_score": 1758434,
+          "crawl_time": "2026-12-04T00:08:53.973990+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1MZkvzzESB",
+          "board_item_url": "https://www.bilibili.com/video/BV1MZkvzzESB",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        },
+        {
+          "id": "real-B站热门-9-aa8851ba522f",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "KDA女团❌凑企鹅女团✅",
+          "source_rank": 9,
+          "hot_score": 2183818,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1MZkvzzESB",
+          "board_item_url": "https://www.bilibili.com/video/BV1MZkvzzESB",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
           "tags_raw": []
         }
       ]
@@ -978,6 +1737,58 @@
       ]
     },
     {
+      "cluster_id": "cluster-2026-12-04-049",
+      "main_title": "面膜怎么敷才最有效",
+      "original_titles": [
+        "面膜怎么敷才最有效"
+      ],
+      "source_platforms": [
+        "百度热搜"
+      ],
+      "board_names": [
+        "百度热搜榜"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 9,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
+      "primary_search_url": "",
+      "source_level": "board_page",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [],
+      "board_item_urls": [],
+      "board_urls": [
+        "https://top.baidu.com/board?tab=realtime"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-百度热搜-9-b4d055774eb6",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "面膜怎么敷才最有效",
+          "source_rank": 9,
+          "hot_score": 7045960,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
       "cluster_id": "cluster-2026-12-04-030",
       "main_title": "《你大爷还是你大爷》【bilibili次元干杯】",
       "original_titles": [
@@ -1034,6 +1845,114 @@
       ]
     },
     {
+      "cluster_id": "cluster-2026-12-04-063",
+      "main_title": "【BLG】Viper·新的约定",
+      "original_titles": [
+        "【BLG】Viper·新的约定"
+      ],
+      "source_platforms": [
+        "B站热门"
+      ],
+      "board_names": [
+        "B站热门"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 10,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "https://www.bilibili.com/video/BV1mgkkz9EgY",
+      "primary_board_item_url": "https://www.bilibili.com/video/BV1mgkkz9EgY",
+      "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
+      "primary_search_url": "",
+      "source_level": "original",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1mgkkz9EgY"
+      ],
+      "board_item_urls": [
+        "https://www.bilibili.com/video/BV1mgkkz9EgY"
+      ],
+      "board_urls": [
+        "https://www.bilibili.com/v/popular/rank/all"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-B站热门-10-a2523c71ea88",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "【BLG】Viper·新的约定",
+          "source_rank": 10,
+          "hot_score": 1645027,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1mgkkz9EgY",
+          "board_item_url": "https://www.bilibili.com/video/BV1mgkkz9EgY",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-050",
+      "main_title": "俄罗斯一处核中心发生严重意外",
+      "original_titles": [
+        "俄罗斯一处核中心发生严重意外"
+      ],
+      "source_platforms": [
+        "百度热搜"
+      ],
+      "board_names": [
+        "百度热搜榜"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 10,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
+      "primary_search_url": "",
+      "source_level": "board_page",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [],
+      "board_item_urls": [],
+      "board_urls": [
+        "https://top.baidu.com/board?tab=realtime"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-百度热搜-10-0a5d4e89050e",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "俄罗斯一处核中心发生严重意外",
+          "source_rank": 10,
+          "hot_score": 6950477,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
       "cluster_id": "cluster-2026-12-04-010",
       "main_title": "吴孟达遗作《骗我一辈子》定档跨年",
       "original_titles": [
@@ -1081,6 +2000,114 @@
           "board_item_url": "",
           "board_url": "https://top.baidu.com/board?tab=realtime",
           "source_level": "board_page",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-051",
+      "main_title": "《两京十五日》豆瓣6.6分",
+      "original_titles": [
+        "《两京十五日》豆瓣6.6分"
+      ],
+      "source_platforms": [
+        "百度热搜"
+      ],
+      "board_names": [
+        "百度热搜榜"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 11,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
+      "primary_search_url": "",
+      "source_level": "board_page",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [],
+      "board_item_urls": [],
+      "board_urls": [
+        "https://top.baidu.com/board?tab=realtime"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-百度热搜-11-6632c0ccf96f",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "《两京十五日》豆瓣6.6分",
+          "source_rank": 11,
+          "hot_score": 6849147,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-064",
+      "main_title": "【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】",
+      "original_titles": [
+        "【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】"
+      ],
+      "source_platforms": [
+        "B站热门"
+      ],
+      "board_names": [
+        "B站热门"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 11,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "https://www.bilibili.com/video/BV1u91kzKEBj",
+      "primary_board_item_url": "https://www.bilibili.com/video/BV1u91kzKEBj",
+      "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
+      "primary_search_url": "",
+      "source_level": "original",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1u91kzKEBj"
+      ],
+      "board_item_urls": [
+        "https://www.bilibili.com/video/BV1u91kzKEBj"
+      ],
+      "board_urls": [
+        "https://www.bilibili.com/v/popular/rank/all"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-B站热门-11-929576034440",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】",
+          "source_rank": 11,
+          "hot_score": 575120,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1u91kzKEBj",
+          "board_item_url": "https://www.bilibili.com/video/BV1u91kzKEBj",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
           "tags_raw": []
         }
       ]
@@ -1194,6 +2221,152 @@
       ]
     },
     {
+      "cluster_id": "cluster-2026-12-04-033",
+      "main_title": "我都被@爆了！这道水流为啥自己扭成了螺旋？",
+      "original_titles": [
+        "我都被@爆了！这道水流为啥自己扭成了螺旋？"
+      ],
+      "source_platforms": [
+        "B站热门"
+      ],
+      "board_names": [
+        "B站热门"
+      ],
+      "first_seen": "2026-12-04T00:08:53.973990+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 12,
+      "appear_count": 2,
+      "is_multi_platform": false,
+      "heat_trend": "steady",
+      "primary_source_url": "https://www.bilibili.com/video/BV1Cv1vzNEVA",
+      "primary_board_item_url": "https://www.bilibili.com/video/BV1Cv1vzNEVA",
+      "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
+      "primary_search_url": "",
+      "source_level": "original",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1Cv1vzNEVA"
+      ],
+      "board_item_urls": [
+        "https://www.bilibili.com/video/BV1Cv1vzNEVA"
+      ],
+      "board_urls": [
+        "https://www.bilibili.com/v/popular/rank/all"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-B站热门-13-1671fa892e79",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "我都被@爆了！这道水流为啥自己扭成了螺旋？",
+          "source_rank": 13,
+          "hot_score": 2347984,
+          "crawl_time": "2026-12-04T00:08:53.973990+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1Cv1vzNEVA",
+          "board_item_url": "https://www.bilibili.com/video/BV1Cv1vzNEVA",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        },
+        {
+          "id": "real-B站热门-12-0977cb32eed8",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "我都被@爆了！这道水流为啥自己扭成了螺旋？",
+          "source_rank": 12,
+          "hot_score": 2606370,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1Cv1vzNEVA",
+          "board_item_url": "https://www.bilibili.com/video/BV1Cv1vzNEVA",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-032",
+      "main_title": "花一个月工资，吃一只香港烧鹅，值得吗？",
+      "original_titles": [
+        "花一个月工资，吃一只香港烧鹅，值得吗？"
+      ],
+      "source_platforms": [
+        "B站热门"
+      ],
+      "board_names": [
+        "B站热门"
+      ],
+      "first_seen": "2026-12-04T00:08:53.973990+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 12,
+      "appear_count": 2,
+      "is_multi_platform": false,
+      "heat_trend": "steady",
+      "primary_source_url": "https://www.bilibili.com/video/BV1rU1XzJEAL",
+      "primary_board_item_url": "https://www.bilibili.com/video/BV1rU1XzJEAL",
+      "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
+      "primary_search_url": "",
+      "source_level": "original",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1rU1XzJEAL"
+      ],
+      "board_item_urls": [
+        "https://www.bilibili.com/video/BV1rU1XzJEAL"
+      ],
+      "board_urls": [
+        "https://www.bilibili.com/v/popular/rank/all"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-B站热门-12-ff138ff9ec33",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "花一个月工资，吃一只香港烧鹅，值得吗？",
+          "source_rank": 12,
+          "hot_score": 1005171,
+          "crawl_time": "2026-12-04T00:08:53.973990+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1rU1XzJEAL",
+          "board_item_url": "https://www.bilibili.com/video/BV1rU1XzJEAL",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        },
+        {
+          "id": "real-B站热门-14-fc397f3d4daf",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "花一个月工资，吃一只香港烧鹅，值得吗？",
+          "source_rank": 14,
+          "hot_score": 1106717,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1rU1XzJEAL",
+          "board_item_url": "https://www.bilibili.com/video/BV1rU1XzJEAL",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
       "cluster_id": "cluster-2026-12-04-012",
       "main_title": "河南一地猪瘟致大量生猪死亡？不实",
       "original_titles": [
@@ -1246,66 +2419,114 @@
       ]
     },
     {
-      "cluster_id": "cluster-2026-12-04-032",
-      "main_title": "花一个月工资，吃一只香港烧鹅，值得吗？",
+      "cluster_id": "cluster-2026-12-04-052",
+      "main_title": "金融监管部门要求提前退保系谣言",
       "original_titles": [
-        "花一个月工资，吃一只香港烧鹅，值得吗？"
+        "金融监管部门要求提前退保系谣言"
       ],
       "source_platforms": [
-        "B站热门"
+        "百度热搜"
       ],
       "board_names": [
-        "B站热门"
+        "百度热搜榜"
       ],
-      "first_seen": "2026-12-04T00:08:53.973990+08:00",
-      "last_seen": "2026-12-04T00:08:53.973990+08:00",
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
       "highest_rank": 12,
       "appear_count": 1,
       "is_multi_platform": false,
       "heat_trend": "new",
-      "primary_source_url": "https://www.bilibili.com/video/BV1rU1XzJEAL",
-      "primary_board_item_url": "https://www.bilibili.com/video/BV1rU1XzJEAL",
-      "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
       "primary_search_url": "",
-      "source_level": "original",
+      "source_level": "board_page",
       "mode": "real",
       "source_origin_type": "hotlist",
       "is_reference_valid": true,
-      "source_urls": [
-        "https://www.bilibili.com/video/BV1rU1XzJEAL"
-      ],
-      "board_item_urls": [
-        "https://www.bilibili.com/video/BV1rU1XzJEAL"
-      ],
+      "source_urls": [],
+      "board_item_urls": [],
       "board_urls": [
-        "https://www.bilibili.com/v/popular/rank/all"
+        "https://top.baidu.com/board?tab=realtime"
       ],
       "search_urls": [],
       "items": [
         {
-          "id": "real-B站热门-12-ff138ff9ec33",
+          "id": "real-百度热搜-12-8d55f0b153e6",
           "mode": "real",
           "source_origin_type": "hotlist",
           "is_reference_valid": true,
-          "source_platform": "B站热门",
-          "board_name": "B站热门",
-          "original_title": "花一个月工资，吃一只香港烧鹅，值得吗？",
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "金融监管部门要求提前退保系谣言",
           "source_rank": 12,
-          "hot_score": 1005171,
-          "crawl_time": "2026-12-04T00:08:53.973990+08:00",
-          "source_url": "https://www.bilibili.com/video/BV1rU1XzJEAL",
-          "board_item_url": "https://www.bilibili.com/video/BV1rU1XzJEAL",
-          "board_url": "https://www.bilibili.com/v/popular/rank/all",
-          "source_level": "original",
+          "hot_score": 6755810,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
           "tags_raw": []
         }
       ]
     },
     {
-      "cluster_id": "cluster-2026-12-04-033",
-      "main_title": "我都被@爆了！这道水流为啥自己扭成了螺旋？",
+      "cluster_id": "cluster-2026-12-04-053",
+      "main_title": "压力大的时候看看听证会的黄仁勋",
       "original_titles": [
-        "我都被@爆了！这道水流为啥自己扭成了螺旋？"
+        "压力大的时候看看听证会的黄仁勋"
+      ],
+      "source_platforms": [
+        "百度热搜"
+      ],
+      "board_names": [
+        "百度热搜榜"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 13,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
+      "primary_search_url": "",
+      "source_level": "board_page",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [],
+      "board_item_urls": [],
+      "board_urls": [
+        "https://top.baidu.com/board?tab=realtime"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-百度热搜-13-fd9e5b092d84",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "压力大的时候看看听证会的黄仁勋",
+          "source_rank": 13,
+          "hot_score": 6668255,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-065",
+      "main_title": "特厨探店|这是天津第一饼？？",
+      "original_titles": [
+        "特厨探店|这是天津第一饼？？"
       ],
       "source_platforms": [
         "B站热门"
@@ -1313,14 +2534,14 @@
       "board_names": [
         "B站热门"
       ],
-      "first_seen": "2026-12-04T00:08:53.973990+08:00",
-      "last_seen": "2026-12-04T00:08:53.973990+08:00",
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
       "highest_rank": 13,
       "appear_count": 1,
       "is_multi_platform": false,
       "heat_trend": "new",
-      "primary_source_url": "https://www.bilibili.com/video/BV1Cv1vzNEVA",
-      "primary_board_item_url": "https://www.bilibili.com/video/BV1Cv1vzNEVA",
+      "primary_source_url": "https://www.bilibili.com/video/BV1bf1vzUEZf",
+      "primary_board_item_url": "https://www.bilibili.com/video/BV1bf1vzUEZf",
       "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
       "primary_search_url": "",
       "source_level": "original",
@@ -1328,10 +2549,10 @@
       "source_origin_type": "hotlist",
       "is_reference_valid": true,
       "source_urls": [
-        "https://www.bilibili.com/video/BV1Cv1vzNEVA"
+        "https://www.bilibili.com/video/BV1bf1vzUEZf"
       ],
       "board_item_urls": [
-        "https://www.bilibili.com/video/BV1Cv1vzNEVA"
+        "https://www.bilibili.com/video/BV1bf1vzUEZf"
       ],
       "board_urls": [
         "https://www.bilibili.com/v/popular/rank/all"
@@ -1339,18 +2560,18 @@
       "search_urls": [],
       "items": [
         {
-          "id": "real-B站热门-13-1671fa892e79",
+          "id": "real-B站热门-13-e2ce843cba53",
           "mode": "real",
           "source_origin_type": "hotlist",
           "is_reference_valid": true,
           "source_platform": "B站热门",
           "board_name": "B站热门",
-          "original_title": "我都被@爆了！这道水流为啥自己扭成了螺旋？",
+          "original_title": "特厨探店|这是天津第一饼？？",
           "source_rank": 13,
-          "hot_score": 2347984,
-          "crawl_time": "2026-12-04T00:08:53.973990+08:00",
-          "source_url": "https://www.bilibili.com/video/BV1Cv1vzNEVA",
-          "board_item_url": "https://www.bilibili.com/video/BV1Cv1vzNEVA",
+          "hot_score": 1305290,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1bf1vzUEZf",
+          "board_item_url": "https://www.bilibili.com/video/BV1bf1vzUEZf",
           "board_url": "https://www.bilibili.com/v/popular/rank/all",
           "source_level": "original",
           "tags_raw": []
@@ -1410,57 +2631,53 @@
       ]
     },
     {
-      "cluster_id": "cluster-2026-12-04-034",
-      "main_title": "KDA女团❌凑企鹅女团✅",
+      "cluster_id": "cluster-2026-12-04-054",
+      "main_title": "男子假扮女童隔空猥亵 获刑15年半",
       "original_titles": [
-        "KDA女团❌凑企鹅女团✅"
+        "男子假扮女童隔空猥亵 获刑15年半"
       ],
       "source_platforms": [
-        "B站热门"
+        "百度热搜"
       ],
       "board_names": [
-        "B站热门"
+        "百度热搜榜"
       ],
-      "first_seen": "2026-12-04T00:08:53.973990+08:00",
-      "last_seen": "2026-12-04T00:08:53.973990+08:00",
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
       "highest_rank": 14,
       "appear_count": 1,
       "is_multi_platform": false,
       "heat_trend": "new",
-      "primary_source_url": "https://www.bilibili.com/video/BV1MZkvzzESB",
-      "primary_board_item_url": "https://www.bilibili.com/video/BV1MZkvzzESB",
-      "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
       "primary_search_url": "",
-      "source_level": "original",
+      "source_level": "board_page",
       "mode": "real",
       "source_origin_type": "hotlist",
       "is_reference_valid": true,
-      "source_urls": [
-        "https://www.bilibili.com/video/BV1MZkvzzESB"
-      ],
-      "board_item_urls": [
-        "https://www.bilibili.com/video/BV1MZkvzzESB"
-      ],
+      "source_urls": [],
+      "board_item_urls": [],
       "board_urls": [
-        "https://www.bilibili.com/v/popular/rank/all"
+        "https://top.baidu.com/board?tab=realtime"
       ],
       "search_urls": [],
       "items": [
         {
-          "id": "real-B站热门-14-eb77acdab7f4",
+          "id": "real-百度热搜-14-2fffc39cb88d",
           "mode": "real",
           "source_origin_type": "hotlist",
           "is_reference_valid": true,
-          "source_platform": "B站热门",
-          "board_name": "B站热门",
-          "original_title": "KDA女团❌凑企鹅女团✅",
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "男子假扮女童隔空猥亵 获刑15年半",
           "source_rank": 14,
-          "hot_score": 1758434,
-          "crawl_time": "2026-12-04T00:08:53.973990+08:00",
-          "source_url": "https://www.bilibili.com/video/BV1MZkvzzESB",
-          "board_item_url": "https://www.bilibili.com/video/BV1MZkvzzESB",
-          "board_url": "https://www.bilibili.com/v/popular/rank/all",
-          "source_level": "original",
+          "hot_score": 6561030,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
           "tags_raw": []
         }
       ]
@@ -1518,10 +2735,10 @@
       ]
     },
     {
-      "cluster_id": "cluster-2026-12-04-035",
-      "main_title": "《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！",
+      "cluster_id": "cluster-2026-12-04-040",
+      "main_title": "DMSO为什么总是除不掉?",
       "original_titles": [
-        "《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！"
+        "DMSO为什么总是除不掉?"
       ],
       "source_platforms": [
         "B站热门"
@@ -1530,13 +2747,13 @@
         "B站热门"
       ],
       "first_seen": "2026-12-04T00:08:53.973990+08:00",
-      "last_seen": "2026-12-04T00:08:53.973990+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
       "highest_rank": 15,
-      "appear_count": 1,
+      "appear_count": 2,
       "is_multi_platform": false,
-      "heat_trend": "new",
-      "primary_source_url": "https://www.bilibili.com/video/BV1FR1azREux",
-      "primary_board_item_url": "https://www.bilibili.com/video/BV1FR1azREux",
+      "heat_trend": "steady",
+      "primary_source_url": "https://www.bilibili.com/video/BV1es1RzCEHr",
+      "primary_board_item_url": "https://www.bilibili.com/video/BV1es1RzCEHr",
       "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
       "primary_search_url": "",
       "source_level": "original",
@@ -1544,10 +2761,10 @@
       "source_origin_type": "hotlist",
       "is_reference_valid": true,
       "source_urls": [
-        "https://www.bilibili.com/video/BV1FR1azREux"
+        "https://www.bilibili.com/video/BV1es1RzCEHr"
       ],
       "board_item_urls": [
-        "https://www.bilibili.com/video/BV1FR1azREux"
+        "https://www.bilibili.com/video/BV1es1RzCEHr"
       ],
       "board_urls": [
         "https://www.bilibili.com/v/popular/rank/all"
@@ -1555,20 +2772,89 @@
       "search_urls": [],
       "items": [
         {
-          "id": "real-B站热门-15-f3355998267d",
+          "id": "real-B站热门-20-74ae12acb7f5",
           "mode": "real",
           "source_origin_type": "hotlist",
           "is_reference_valid": true,
           "source_platform": "B站热门",
           "board_name": "B站热门",
-          "original_title": "《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！",
-          "source_rank": 15,
-          "hot_score": 2399526,
+          "original_title": "DMSO为什么总是除不掉?",
+          "source_rank": 20,
+          "hot_score": 2236704,
           "crawl_time": "2026-12-04T00:08:53.973990+08:00",
-          "source_url": "https://www.bilibili.com/video/BV1FR1azREux",
-          "board_item_url": "https://www.bilibili.com/video/BV1FR1azREux",
+          "source_url": "https://www.bilibili.com/video/BV1es1RzCEHr",
+          "board_item_url": "https://www.bilibili.com/video/BV1es1RzCEHr",
           "board_url": "https://www.bilibili.com/v/popular/rank/all",
           "source_level": "original",
+          "tags_raw": []
+        },
+        {
+          "id": "real-B站热门-15-70867424931c",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "DMSO为什么总是除不掉?",
+          "source_rank": 15,
+          "hot_score": 2483666,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1es1RzCEHr",
+          "board_item_url": "https://www.bilibili.com/video/BV1es1RzCEHr",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-055",
+      "main_title": "许家印案 进入候选名单",
+      "original_titles": [
+        "许家印案 进入候选名单"
+      ],
+      "source_platforms": [
+        "百度热搜"
+      ],
+      "board_names": [
+        "百度热搜榜"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 15,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
+      "primary_search_url": "",
+      "source_level": "board_page",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [],
+      "board_item_urls": [],
+      "board_urls": [
+        "https://top.baidu.com/board?tab=realtime"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-百度热搜-15-1672a7604359",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "许家印案 进入候选名单",
+          "source_rank": 15,
+          "hot_score": 6472401,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
           "tags_raw": []
         }
       ]
@@ -1638,11 +2924,11 @@
         "B站热门"
       ],
       "first_seen": "2026-12-04T00:08:53.973990+08:00",
-      "last_seen": "2026-12-04T00:08:53.973990+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
       "highest_rank": 16,
-      "appear_count": 1,
+      "appear_count": 2,
       "is_multi_platform": false,
-      "heat_trend": "new",
+      "heat_trend": "steady",
       "primary_source_url": "https://www.bilibili.com/video/BV15K1Yz7Ev2",
       "primary_board_item_url": "https://www.bilibili.com/video/BV15K1Yz7Ev2",
       "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
@@ -1677,6 +2963,131 @@
           "board_item_url": "https://www.bilibili.com/video/BV15K1Yz7Ev2",
           "board_url": "https://www.bilibili.com/v/popular/rank/all",
           "source_level": "original",
+          "tags_raw": []
+        },
+        {
+          "id": "real-B站热门-20-7acf68ccf3c2",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】",
+          "source_rank": 20,
+          "hot_score": 755504,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV15K1Yz7Ev2",
+          "board_item_url": "https://www.bilibili.com/video/BV15K1Yz7Ev2",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-066",
+      "main_title": "“绝境之下，放手一搏方有一线生机.”【M3-降调】【龙场悟道の小曲】",
+      "original_titles": [
+        "“绝境之下，放手一搏方有一线生机.”【M3-降调】【龙场悟道の小曲】"
+      ],
+      "source_platforms": [
+        "B站热门"
+      ],
+      "board_names": [
+        "B站热门"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 16,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "https://www.bilibili.com/video/BV1EJ1ez4E5G",
+      "primary_board_item_url": "https://www.bilibili.com/video/BV1EJ1ez4E5G",
+      "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
+      "primary_search_url": "",
+      "source_level": "original",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1EJ1ez4E5G"
+      ],
+      "board_item_urls": [
+        "https://www.bilibili.com/video/BV1EJ1ez4E5G"
+      ],
+      "board_urls": [
+        "https://www.bilibili.com/v/popular/rank/all"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-B站热门-16-54b5bb546eb9",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "“绝境之下，放手一搏方有一线生机.”【M3-降调】【龙场悟道の小曲】",
+          "source_rank": 16,
+          "hot_score": 1105340,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1EJ1ez4E5G",
+          "board_item_url": "https://www.bilibili.com/video/BV1EJ1ez4E5G",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-056",
+      "main_title": "又一型国产隐形战机要来了",
+      "original_titles": [
+        "又一型国产隐形战机要来了"
+      ],
+      "source_platforms": [
+        "百度热搜"
+      ],
+      "board_names": [
+        "百度热搜榜"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 16,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
+      "primary_search_url": "",
+      "source_level": "board_page",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [],
+      "board_item_urls": [],
+      "board_urls": [
+        "https://top.baidu.com/board?tab=realtime"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-百度热搜-16-d27a1da7e13f",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "又一型国产隐形战机要来了",
+          "source_rank": 16,
+          "hot_score": 6373467,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
           "tags_raw": []
         }
       ]
@@ -1729,6 +3140,114 @@
           "board_item_url": "",
           "board_url": "https://top.baidu.com/board?tab=realtime",
           "source_level": "board_page",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-057",
+      "main_title": "24岁独居女生遭入室杀害",
+      "original_titles": [
+        "24岁独居女生遭入室杀害"
+      ],
+      "source_platforms": [
+        "百度热搜"
+      ],
+      "board_names": [
+        "百度热搜榜"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 17,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
+      "primary_search_url": "",
+      "source_level": "board_page",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [],
+      "board_item_urls": [],
+      "board_urls": [
+        "https://top.baidu.com/board?tab=realtime"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-百度热搜-17-a88ce1d20444",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "24岁独居女生遭入室杀害",
+          "source_rank": 17,
+          "hot_score": 6271269,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-067",
+      "main_title": "【原创动画】her｜自由与毅然 OC动画",
+      "original_titles": [
+        "【原创动画】her｜自由与毅然 OC动画"
+      ],
+      "source_platforms": [
+        "B站热门"
+      ],
+      "board_names": [
+        "B站热门"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 17,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "https://www.bilibili.com/video/BV11t12zzEFG",
+      "primary_board_item_url": "https://www.bilibili.com/video/BV11t12zzEFG",
+      "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
+      "primary_search_url": "",
+      "source_level": "original",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [
+        "https://www.bilibili.com/video/BV11t12zzEFG"
+      ],
+      "board_item_urls": [
+        "https://www.bilibili.com/video/BV11t12zzEFG"
+      ],
+      "board_urls": [
+        "https://www.bilibili.com/v/popular/rank/all"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-B站热门-17-ffa5f874fe09",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "【原创动画】her｜自由与毅然 OC动画",
+          "source_rank": 17,
+          "hot_score": 485002,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV11t12zzEFG",
+          "board_item_url": "https://www.bilibili.com/video/BV11t12zzEFG",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
           "tags_raw": []
         }
       ]
@@ -1842,6 +3361,62 @@
       ]
     },
     {
+      "cluster_id": "cluster-2026-12-04-068",
+      "main_title": "《底层代码の冲突》",
+      "original_titles": [
+        "《底层代码の冲突》"
+      ],
+      "source_platforms": [
+        "B站热门"
+      ],
+      "board_names": [
+        "B站热门"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 18,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "https://www.bilibili.com/video/BV1rdkBzqEB9",
+      "primary_board_item_url": "https://www.bilibili.com/video/BV1rdkBzqEB9",
+      "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
+      "primary_search_url": "",
+      "source_level": "original",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1rdkBzqEB9"
+      ],
+      "board_item_urls": [
+        "https://www.bilibili.com/video/BV1rdkBzqEB9"
+      ],
+      "board_urls": [
+        "https://www.bilibili.com/v/popular/rank/all"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-B站热门-18-c2626b569eda",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "《底层代码の冲突》",
+          "source_rank": 18,
+          "hot_score": 2843220,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1rdkBzqEB9",
+          "board_item_url": "https://www.bilibili.com/video/BV1rdkBzqEB9",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
       "cluster_id": "cluster-2026-12-04-038",
       "main_title": "主宇宙灭霸在mj宇宙开启了新生活",
       "original_titles": [
@@ -1950,6 +3525,58 @@
       ]
     },
     {
+      "cluster_id": "cluster-2026-12-04-058",
+      "main_title": "歼-10旱地拔葱太帅了",
+      "original_titles": [
+        "歼-10旱地拔葱太帅了"
+      ],
+      "source_platforms": [
+        "百度热搜"
+      ],
+      "board_names": [
+        "百度热搜榜"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 18,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
+      "primary_search_url": "",
+      "source_level": "board_page",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [],
+      "board_item_urls": [],
+      "board_urls": [
+        "https://top.baidu.com/board?tab=realtime"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-百度热搜-18-fc8c407a418d",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "歼-10旱地拔葱太帅了",
+          "source_rank": 18,
+          "hot_score": 6187311,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
       "cluster_id": "cluster-2026-12-04-019",
       "main_title": "“短途蹭饭商务座”将成历史",
       "original_titles": [
@@ -1997,6 +3624,62 @@
           "board_item_url": "",
           "board_url": "https://top.baidu.com/board?tab=realtime",
           "source_level": "board_page",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-069",
+      "main_title": "今天吃梵高的蛋炒饭~~",
+      "original_titles": [
+        "今天吃梵高的蛋炒饭~~"
+      ],
+      "source_platforms": [
+        "B站热门"
+      ],
+      "board_names": [
+        "B站热门"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 19,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "https://www.bilibili.com/video/BV1ZZ1azQEkJ",
+      "primary_board_item_url": "https://www.bilibili.com/video/BV1ZZ1azQEkJ",
+      "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
+      "primary_search_url": "",
+      "source_level": "original",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1ZZ1azQEkJ"
+      ],
+      "board_item_urls": [
+        "https://www.bilibili.com/video/BV1ZZ1azQEkJ"
+      ],
+      "board_urls": [
+        "https://www.bilibili.com/v/popular/rank/all"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-B站热门-19-aa8c5d5660a0",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "B站热门",
+          "board_name": "B站热门",
+          "original_title": "今天吃梵高的蛋炒饭~~",
+          "source_rank": 19,
+          "hot_score": 2928289,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "https://www.bilibili.com/video/BV1ZZ1azQEkJ",
+          "board_item_url": "https://www.bilibili.com/video/BV1ZZ1azQEkJ",
+          "board_url": "https://www.bilibili.com/v/popular/rank/all",
+          "source_level": "original",
           "tags_raw": []
         }
       ]
@@ -2058,57 +3741,105 @@
       ]
     },
     {
-      "cluster_id": "cluster-2026-12-04-040",
-      "main_title": "DMSO为什么总是除不掉?",
+      "cluster_id": "cluster-2026-12-04-059",
+      "main_title": "蔡天凤案法官：这不是谋杀 是屠杀",
       "original_titles": [
-        "DMSO为什么总是除不掉?"
+        "蔡天凤案法官：这不是谋杀 是屠杀"
       ],
       "source_platforms": [
-        "B站热门"
+        "百度热搜"
       ],
       "board_names": [
-        "B站热门"
+        "百度热搜榜"
       ],
-      "first_seen": "2026-12-04T00:08:53.973990+08:00",
-      "last_seen": "2026-12-04T00:08:53.973990+08:00",
-      "highest_rank": 20,
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 19,
       "appear_count": 1,
       "is_multi_platform": false,
       "heat_trend": "new",
-      "primary_source_url": "https://www.bilibili.com/video/BV1es1RzCEHr",
-      "primary_board_item_url": "https://www.bilibili.com/video/BV1es1RzCEHr",
-      "primary_board_url": "https://www.bilibili.com/v/popular/rank/all",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
       "primary_search_url": "",
-      "source_level": "original",
+      "source_level": "board_page",
       "mode": "real",
       "source_origin_type": "hotlist",
       "is_reference_valid": true,
-      "source_urls": [
-        "https://www.bilibili.com/video/BV1es1RzCEHr"
-      ],
-      "board_item_urls": [
-        "https://www.bilibili.com/video/BV1es1RzCEHr"
-      ],
+      "source_urls": [],
+      "board_item_urls": [],
       "board_urls": [
-        "https://www.bilibili.com/v/popular/rank/all"
+        "https://top.baidu.com/board?tab=realtime"
       ],
       "search_urls": [],
       "items": [
         {
-          "id": "real-B站热门-20-74ae12acb7f5",
+          "id": "real-百度热搜-19-e4d245989788",
           "mode": "real",
           "source_origin_type": "hotlist",
           "is_reference_valid": true,
-          "source_platform": "B站热门",
-          "board_name": "B站热门",
-          "original_title": "DMSO为什么总是除不掉?",
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "蔡天凤案法官：这不是谋杀 是屠杀",
+          "source_rank": 19,
+          "hot_score": 6096730,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
+          "tags_raw": []
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2026-12-04-060",
+      "main_title": "新装备+1+1+1 这是我能看的吗",
+      "original_titles": [
+        "新装备+1+1+1 这是我能看的吗"
+      ],
+      "source_platforms": [
+        "百度热搜"
+      ],
+      "board_names": [
+        "百度热搜榜"
+      ],
+      "first_seen": "2026-12-04T19:54:55.926151+08:00",
+      "last_seen": "2026-12-04T19:54:55.926151+08:00",
+      "highest_rank": 20,
+      "appear_count": 1,
+      "is_multi_platform": false,
+      "heat_trend": "new",
+      "primary_source_url": "",
+      "primary_board_item_url": "",
+      "primary_board_url": "https://top.baidu.com/board?tab=realtime",
+      "primary_search_url": "",
+      "source_level": "board_page",
+      "mode": "real",
+      "source_origin_type": "hotlist",
+      "is_reference_valid": true,
+      "source_urls": [],
+      "board_item_urls": [],
+      "board_urls": [
+        "https://top.baidu.com/board?tab=realtime"
+      ],
+      "search_urls": [],
+      "items": [
+        {
+          "id": "real-百度热搜-20-67c12238bff2",
+          "mode": "real",
+          "source_origin_type": "hotlist",
+          "is_reference_valid": true,
+          "source_platform": "百度热搜",
+          "board_name": "百度热搜榜",
+          "original_title": "新装备+1+1+1 这是我能看的吗",
           "source_rank": 20,
-          "hot_score": 2236704,
-          "crawl_time": "2026-12-04T00:08:53.973990+08:00",
-          "source_url": "https://www.bilibili.com/video/BV1es1RzCEHr",
-          "board_item_url": "https://www.bilibili.com/video/BV1es1RzCEHr",
-          "board_url": "https://www.bilibili.com/v/popular/rank/all",
-          "source_level": "original",
+          "hot_score": 5993489,
+          "crawl_time": "2026-12-04T19:54:55.926151+08:00",
+          "source_url": "",
+          "board_item_url": "",
+          "board_url": "https://top.baidu.com/board?tab=realtime",
+          "source_level": "board_page",
           "tags_raw": []
         }
       ]
